@@ -67,12 +67,12 @@ const Landing = () => {
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16 animate-scale-in">
                 <Link to="/register">
-                  <Button variant="hero" size="lg" className="w-full sm:w-auto">
-                    Start Creating Notes
+                  <Button variant="hero" size="lg" className="w-full py-2 sm:w-auto">
+                    Start Learning
                   </Button>
                 </Link>
                 <Link to="/login">
-                  <Button variant="glass" size="lg" className="w-full sm:w-auto">
+                  <Button variant="glass" size="lg" className="w-full py-2 sm:w-auto">
                     I Have an Account
                   </Button>
                 </Link>
