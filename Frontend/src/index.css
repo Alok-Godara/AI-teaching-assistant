@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GenAI Teaching Assistant Design System - Modern AI Theme */
+
+@layer base {
+  :root {
+    /* Light mode - White and Blue theme */
+    --background: 0 0% 100%;
+    --background-secondary: 220 14% 96%;
+    --foreground: 220 8% 15%;
+
+    /* Glass-morphism cards */
+    --card: 0 0% 100%;
+    --card-foreground: 220 8% 15%;
+    --card-glass: 220 14% 99%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 8% 15%;
+
+    /* Blue primary theme */
+    --primary: 217 91% 60%;
+    --primary-light: 217 81% 70%;
+    --primary-glow: 217 91% 75%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Subtle secondary for cards and buttons */
+    --secondary: 220 14% 92%;
+    --secondary-foreground: 220 8% 25%;
+
+    /* Muted colors for supporting text */
+    --muted: 220 14% 95%;
+    --muted-foreground: 220 8% 45%;
+
+    /* Accent for highlights and interactive elements */
+    --accent: 200 98% 60%;
+    --accent-light: 200 85% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Error states */
+    --destructive: 0 75% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 220 13% 90%;
+    --input: 220 13% 96%;
+    --ring: 217 91% 60%;
+
+    /* Gradients for beautiful blue effects */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(200 98% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220 14% 96%), hsl(220 13% 98%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(200 98% 60%) 50%, hsl(190 95% 65%) 100%);
+
+    /* Shadows for depth */
+    --shadow-subtle: 0 2px 8px -2px hsl(220 8% 20% / 0.08);
+    --shadow-medium: 0 8px 24px -4px hsl(220 8% 20% / 0.12);
+    --shadow-strong: 0 16px 40px -8px hsl(220 8% 20% / 0.18);
+    --shadow-glow: 0 0 30px hsl(217 91% 60% / 0.3);
+
+    /* Animation durations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode - Blue and Dark Grey theme */
+    --background: 220 15% 8%;
+    --background-secondary: 220 12% 6%;
+    --foreground: 220 8% 92%;
+
+    --card: 220 12% 10%;
+    --card-foreground: 220 8% 92%;
+    --card-glass: 220 15% 12%;
+
+    --popover: 220 12% 10%;
+    --popover-foreground: 220 8% 92%;
+
+    --primary: 217 91% 68%;
+    --primary-light: 217 81% 78%;
+    --primary-glow: 217 91% 85%;
+    --primary-foreground: 220 15% 8%;
+
+    --secondary: 220 10% 18%;
+    --secondary-foreground: 220 8% 82%;
+
+    --muted: 220 8% 15%;
+    --muted-foreground: 220 6% 60%;
+
+    --accent: 200 98% 70%;
+    --accent-light: 200 85% 80%;
+    --accent-foreground: 220 15% 8%;
+
+    --destructive: 0 65% 58%;
+    --destructive-foreground: 220 8% 92%;
+
+    --border: 220 8% 20%;
+    --input: 220 8% 15%;
+    --ring: 217 91% 68%;
+
+    /* Dark mode blue gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 68%), hsl(200 98% 70%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220 10% 16%), hsl(220 8% 18%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 68%) 0%, hsl(200 98% 70%) 50%, hsl(190 95% 75%) 100%);
+
+    /* Dark mode shadows */
+    --shadow-subtle: 0 2px 8px -2px hsl(220 15% 5% / 0.3);
+    --shadow-medium: 0 8px 24px -4px hsl(220 15% 5% / 0.4);
+    --shadow-strong: 0 16px 40px -8px hsl(220 15% 5% / 0.5);
+    --shadow-glow: 0 0 30px hsl(217 91% 68% / 0.4);
+
+    --sidebar-background: 220 15% 8%;
+    --sidebar-foreground: 220 8% 92%;
+    --sidebar-primary: 217 91% 68%;
+    --sidebar-primary-foreground: 220 15% 8%;
+    --sidebar-accent: 220 8% 15%;
+    --sidebar-accent-foreground: 220 8% 92%;
+    --sidebar-border: 220 8% 20%;
+    --sidebar-ring: 217 91% 68%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
